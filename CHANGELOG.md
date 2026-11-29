@@ -1,6 +1,8 @@
 # Changelog
 
-## Unreleased
+## 0.2.0 - 2026-11-29
+
+Guided setup, and a blocked sync stays in the status bar until it is fixed.
 
 - Getting started: when punk is missing, too old or has no store, the Punk Records view and the status
   bar (`punk: set up`) offer the next step (install or upgrade with pipx in a terminal, create or clone

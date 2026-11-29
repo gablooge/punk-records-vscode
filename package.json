@@ -2,7 +2,7 @@
   "name": "punk-records",
   "displayName": "Punk Records",
   "description": "Sync status, commands, conflict diffs and a memories sidebar for Punk Records (CLAUDE.md, AGENTS.md, napkins, rules across projects and machines).",
-  "version": "0.1.0",
+  "version": "0.2.0",
   "publisher": "gablooge",
   "license": "MIT",
   "icon": "images/icon.png",
